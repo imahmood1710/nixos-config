@@ -9,14 +9,14 @@
 		# python3
 		# python312Packages.python-lsp-server
 		(python312.withPackages (ps: with ps; [
-			python-lsp-server
+			# python-lsp-server
 			numpy
 			scipy
 			pandas
-			statsmodels
-			scikit-learn
-			pytest
-			pypdf
+			# statsmodels
+			# scikit-learn
+			# pytest
+			# pypdf
 		]))
 		rustup
 		ghc

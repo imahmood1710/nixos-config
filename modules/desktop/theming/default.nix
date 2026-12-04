@@ -14,6 +14,7 @@ in
 
 	home-manager.users.${config.user} = {
 		home.pointerCursor = {
+			enable = true;
 			package = pkgs.catppuccin-cursors.frappeDark;
 			gtk.enable = true;
 			x11.enable = true;
