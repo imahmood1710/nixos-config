@@ -8,6 +8,7 @@
 		shellAliases = {
 			ls = "lsd";
 			nix-shell = "nix-shell --command fish";
+			zed = "exec zeditor .";
 		};
 	};
 }
